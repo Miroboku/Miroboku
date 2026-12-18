@@ -1,24 +1,49 @@
-<h1 align="center">Hi 👋, I'm Vladyslav</h1>
-<h3 align="center">I'm Vladyslav Hushpet, a Junior QA Engineer. Highly motivated to grow in the software testing industry with a genuine passion for GameDev and professional game testing.</h3>
+<div align="center">
 
-- 🌱 I’m currently learning **C# and Test Automation (Playwright)**
+### Hi, I'm Vladyslav
 
-- 👨💻 My project: [QA Flash Cards](https://miroboku.github.io/QA_flashcards/)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,50:3b82f6,100:06b6d4&height=4&section=header" width="100%" alt="" />
 
-- 📫 How to reach me: **vladgushpet@gmail.com**
+<br />
 
-- 📄 My CV: [https://miroboku.github.io/QA_Junior_CV/](https://miroboku.github.io/QA_Junior_CV/)
+![QA Engineer](https://img.shields.io/badge/QA%20Engineer-1e1b4b?style=for-the-badge&logo=checkmarx&logoColor=a78bfa)
+![Almost 3D Artist](https://img.shields.io/badge/Almost%203D%20Artist-1e293b?style=for-the-badge&logo=blender&logoColor=f59e0b)
+![Game Localizer](https://img.shields.io/badge/Game%20Localizer-0f172a?style=for-the-badge&logo=transifex&logoColor=38bdf8)
+![UE Modder](https://img.shields.io/badge/UE%20Modder-111827?style=for-the-badge&logo=unrealengine&logoColor=e5e7eb)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/vladyslav-hushpet/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vladyslav-hushpet" height="30" width="40" /></a>
-<a href="https://discord.gg/hashpi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="hashpi" height="30" width="40" /></a>
-</p>
+<br />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> 
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
-  <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> 
-  <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> 
-</p>
+**QA Engineer**, **almost a 3D Artist**, **game localizer**, and **Unreal Engine game modder**.
+
+</div>
+
+<br />
+
+<table>
+  <tr>
+    <td><strong>Core Focus</strong></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/-QA%20%26%20Localization-18181b?style=flat-square&logo=gitbook&logoColor=ffffff" alt="" />
+      <img src="https://img.shields.io/badge/-UE%20Modding-18181b?style=flat-square&logo=unrealengine&logoColor=ffffff" alt="" />
+      <img src="https://img.shields.io/badge/-3D%20Assets-18181b?style=flat-square&logo=blender&logoColor=ffffff" alt="" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<table>
+  <tr>
+    <td><strong>Tools &amp; Tech</strong></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/Blender-EA7600?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
+      <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine" />
+      <img src="https://img.shields.io/badge/Gemini-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+    </td>
+  </tr>
+</table>
